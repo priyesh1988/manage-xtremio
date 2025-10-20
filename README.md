@@ -1,7 +1,5 @@
-XtremIO Cinder Driver for Liberty
-=================================
-
-This driver adds support for Glance generic caching in Liberty
+XtremIO Management
+==================
 
 
 XtremIO Block Storage driver configuration
